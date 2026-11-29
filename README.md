@@ -187,3 +187,9 @@ License: **Apache-2.0** ([LICENSE](LICENSE)); third-party attribution in [NOTICE
 <p align="center">
   <sub>Built by the HyperonX team and the Fairwave community. The air is for everyone.</sub>
 </p>
+
+## Community
+
+Questions, ideas, or want to follow along? Join the Discord:
+
+**[discord.gg/qtS7NvaZc2](https://discord.gg/qtS7NvaZc2)**
